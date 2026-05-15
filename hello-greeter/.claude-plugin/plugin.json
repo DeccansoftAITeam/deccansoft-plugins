@@ -1,0 +1,8 @@
+{
+  "name": "hello-greeter",
+  "description": "A friendly greeting plugin to learn the plugin basics",
+  "version": "1.0.0",
+  "author": {
+    "name": "Sandeep Soni"
+  }
+}
